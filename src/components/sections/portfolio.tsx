@@ -7,21 +7,21 @@ const projects = [
   {
     title: "QuantumLeap CRM",
     description: "A comprehensive CRM platform for tech startups, focusing on intuitive UX and powerful analytics.",
-    image: "https://placehold.co/600x400.png",
+    image: "https://placehold.co/800x600.png",
     tags: ["Next.js", "Tailwind CSS", "Firebase"],
     hint: "corporate saas",
   },
   {
     title: "Elysian E-commerce",
     description: "An elegant online store for a luxury fashion brand, featuring a custom design system and smooth animations.",
-    image: "https://placehold.co/600x400.png",
+    image: "https://placehold.co/800x600.png",
     tags: ["Shopify", "React", "GraphQL"],
     hint: "fashion website",
   },
   {
     title: "Nova Dashboard",
     description: "Data visualization and management tool for a financial services company, built for performance and security.",
-    image: "https://placehold.co/600x400.png",
+    image: "https://placehold.co/800x600.png",
     tags: ["React", "D3.js", "Node.js"],
     hint: "data dashboard",
   },
@@ -44,8 +44,8 @@ export default function Portfolio() {
                 <Image 
                   src={project.image} 
                   alt={project.title} 
-                  width={600} 
-                  height={400} 
+                  width={800} 
+                  height={600} 
                   className="w-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-105"
                   data-ai-hint={project.hint} 
                 />
